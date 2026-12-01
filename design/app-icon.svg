@@ -1,0 +1,9 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Погода рядом — Атмосферное табло</title>
+  <rect width="512" height="512" fill="#101923"/>
+  <!-- Обычная иконка: scale(1.1); maskable: scale(0.86), центр 256,256. -->
+  <g transform="translate(256 256) scale(1.1) translate(-256 -256)" fill="none" stroke-width="20" stroke-linecap="round">
+    <path d="M152 260 A104 104 0 0 1 360 260" stroke="#FFC46B"/>
+    <path d="M128 300 H384 M128 348 H384" stroke="#F2F5F8"/>
+  </g>
+</svg>
